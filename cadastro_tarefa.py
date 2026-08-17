@@ -1,4 +1,5 @@
-##Instruções Seguidas 1 a 7##
+##Tarefa Realizada pela Dupla:
+# Lucca de Andrade Vianna Braz & Lucas Malfacine Rodrigues 
 
 print("=== Cadastro de Tarefa ===")
 
